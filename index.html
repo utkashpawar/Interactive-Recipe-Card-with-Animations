@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Grandma's Fudge Chocolate Cake | Recipe Card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Kalam:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="card" id="recipeCard">
+
+    <span class="tape tape--left" aria-hidden="true"></span>
+    <span class="tape tape--right" aria-hidden="true"></span>
+
+    <header class="card__header">
+      <p class="eyebrow">Recipe Card No. 07 — Dessert</p>
+      <h1 class="title">Grandma's Fudge Chocolate Cake</h1>
+      <p class="subtitle">Dense, glossy, and unreasonably good with a scoop of vanilla ice cream.</p>
+    </header>
+
+    <div class="card__body">
+
+      <div class="col col--left">
+
+        <div class="dish-frame">
+          <svg viewBox="0 0 320 240" class="dish-art" role="img" aria-label="Illustration of a sliced chocolate layer cake">
+            <ellipse cx="160" cy="205" rx="120" ry="14" fill="#2A1F17" opacity="0.12"/>
+            <ellipse cx="160" cy="190" rx="130" ry="20" fill="#FBF3E7" stroke="#3D2B1F" stroke-width="2"/>
+            <rect x="70" y="120" width="180" height="34" rx="4" fill="#4A2C1D"/>
+            <rect x="70" y="98" width="180" height="10" fill="#B5502D"/>
+            <rect x="80" y="86" width="160" height="16" rx="3" fill="#5A3624"/>
+            <rect x="80" y="80" width="160" height="8" fill="#B5502D"/>
+            <rect x="90" y="66" width="140" height="18" rx="3" fill="#4A2C1D"/>
+            <g fill="#6B3A22">
+              <path d="M96 84 q-2 14 4 18 q6 4 2 12 q-3 6 4 6 q6 0 3-8 q-3-8 2-12 q6-4 2-14z"/>
+              <path d="M150 84 q-2 12 5 16 q6 4 1 11 q-3 5 4 5 q6 0 2-7 q-3-7 2-11 q6-4 1-13z"/>
+              <path d="M205 84 q-2 13 4 17 q6 4 2 11 q-3 6 4 6 q6 0 2-8 q-3-7 2-11 q6-4 1-14z"/>
+            </g>
+            <circle cx="160" cy="60" r="7" fill="#8C2A2A"/>
+            <path d="M160 53 q4-8 10-9" stroke="#4A6B3B" stroke-width="2" fill="none"/>
+            <g stroke-width="3" stroke-linecap="round">
+              <line x1="110" y1="90" x2="115" y2="94" stroke="#D9A441"/>
+              <line x1="200" y1="92" x2="196" y2="97" stroke="#7A8B69"/>
+              <line x1="175" y1="70" x2="180" y2="75" stroke="#D9A441"/>
+              <line x1="130" y1="72" x2="126" y2="77" stroke="#7A8B69"/>
+            </g>
+          </svg>
+        </div>
+
+        <ul class="meta-row">
+          <li class="meta-item">
+            <span class="meta-value" id="prepTimeValue">45</span>
+            <span class="meta-unit">min prep</span>
+          </li>
+          <li class="meta-item">
+            <span class="meta-value">8</span>
+            <span class="meta-unit">servings</span>
+          </li>
+          <li class="meta-item">
+            <span class="meta-value">Medium</span>
+            <span class="meta-unit">difficulty</span>
+          </li>
+        </ul>
+
+        <section class="section" id="ingredientsSection">
+          <div class="section__head">
+            <h2 class="section__title">Ingredients</h2>
+            <button class="btn btn--ghost" id="toggleIngredients" aria-expanded="false" aria-controls="ingredientsList">
+              Show Ingredients
+            </button>
+          </div>
+
+          <p class="hint">Tip: click an ingredient once it's in the bowl to check it off.</p>
+
+          <ul class="ingredients" id="ingredientsList" hidden>
+            <li class="ingredient"><span class="qty">1¾ cups</span> all-purpose flour</li>
+            <li class="ingredient"><span class="qty">2 cups</span> granulated sugar</li>
+            <li class="ingredient"><span class="qty">¾ cup</span> unsweetened cocoa powder</li>
+            <li class="ingredient"><span class="qty">1½ tsp</span> baking powder</li>
+            <li class="ingredient"><span class="qty">1½ tsp</span> baking soda</li>
+            <li class="ingredient"><span class="qty">1 tsp</span> salt</li>
+            <li class="ingredient"><span class="qty">2</span> large eggs</li>
+            <li class="ingredient"><span class="qty">1 cup</span> whole milk</li>
+            <li class="ingredient"><span class="qty">½ cup</span> vegetable oil</li>
+            <li class="ingredient"><span class="qty">2 tsp</span> vanilla extract</li>
+            <li class="ingredient"><span class="qty">1 cup</span> boiling water</li>
+          </ul>
+        </section>
+      </div>
+
+      <div class="col col--right">
+
+        <section class="section" id="stepsSection">
+          <div class="section__head">
+            <h2 class="section__title">Steps</h2>
+            <button class="btn btn--ghost" id="toggleSteps" aria-expanded="false" aria-controls="stepsList">
+              Show Steps
+            </button>
+          </div>
+
+          <ol class="steps" id="stepsList" hidden>
+            <li class="step" data-step="1">Preheat the oven to 350°F (175°C). Grease and flour two 9-inch round cake pans.</li>
+            <li class="step" data-step="2">Whisk together flour, sugar, cocoa, baking powder, baking soda, and salt in a large bowl.</li>
+            <li class="step" data-step="3">Add eggs, milk, oil, and vanilla. Beat on medium speed for 2 minutes.</li>
+            <li class="step" data-step="4">Stir in the boiling water last — the batter will be thin, that's correct.</li>
+            <li class="step" data-step="5">Divide batter evenly between the pans and bake for 30–35 minutes, until a toothpick comes out clean.</li>
+            <li class="step" data-step="6">Cool in the pans for 10 minutes, then turn out onto a wire rack to cool completely.</li>
+            <li class="step" data-step="7">Frost, stack, and slice once fully cooled. Serve and enjoy.</li>
+          </ol>
+
+          <div class="cook-controls">
+            <button class="btn btn--primary" id="startCookingBtn">Start Cooking</button>
+            <button class="btn btn--secondary" id="nextStepBtn" disabled>Next Step</button>
+            <span class="step-counter" id="stepCounter" aria-live="polite"></span>
+          </div>
+
+          <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progressBar">
+            <div class="progress__fill" id="progressFill"></div>
+          </div>
+
+          <div class="timer" id="timerBox" hidden>
+            <span class="timer__label">Time remaining</span>
+            <span class="timer__value" id="timerValue">45:00</span>
+          </div>
+        </section>
+
+        <div class="card__actions no-print">
+          <button class="btn btn--ghost" id="printBtn">Print Recipe</button>
+        </div>
+      </div>
+
+    </div>
+
+    <footer class="card__footer">
+      <p>From Vault of Codes — Internship Assignment 2</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
